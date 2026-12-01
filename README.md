@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋, I am Eden.
 
-<!--
-**edengezai43-code/edengezai43-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a sophomore studying Cybersecurity. I'm working on building my technical skills, gaining hands-on experience, and learning more about the field.
 
-Here are some ideas to get you started:
+I'm interested in understanding how technology works, how systems are protected, and how security problems can be prevented.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Sophomore studying Cybersecurity
+- Learning Python, PHP, and C++
+- Working with Linux and Ubuntu
+- Interested in cybersecurity, networking, and IT
+
+### What I'm Working On
+
+I'm building my experience through coursework, IT support, and personal projects. I've also worked with Ubuntu, web servers, and HTTPS.
+
+I'm currently exploring cybersecurity courses and working toward earning certifications.
+
+### What I Want to Learn Next
+- Network security
+- Python for cybersecurity
+- Linux administration
+- Cloud security
+
+Thanks for visiting my profile!
